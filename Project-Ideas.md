@@ -40,6 +40,7 @@ Not implemented
 ## References
 - https://chemrxiv.org/engage/chemrxiv/public-api/documentation
 
+---
 
 # Project Idea 2:  Add a module to request metadata from Open Science Framework
 
@@ -85,6 +86,7 @@ Not implement
 
 - https://developer.osf.io
 
+---
 
 # Project Idea 3:  Improve PubMed and PubMedCentral modules
 
